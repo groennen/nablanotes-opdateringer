@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>Nabla Notes Beta</title>
+    <sparkle:bundleIdentifier>dk.gmbyg.nablanotes.beta</sparkle:bundleIdentifier>
+    <item>
+      <title>Nabla Notes 0.55.0 · 5</title>
+      <sparkle:version>55.0.5</sparkle:version>
+      <sparkle:shortVersionString>0.55.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.2</sparkle:minimumSystemVersion>
+      <description sparkle:format="plain-text">Kortere velkomst, og appen finder nu selv nye versioner.</description>
+      <enclosure url="https://github.com/groennen/nablanotes-opdateringer/releases/download/beta-0.55.0-5/nablanotes-beta-0.55.0-5-opdatering.dmg" length="82188288" type="application/octet-stream" sparkle:edSignature="OLcMdEec4vgia4g5Q4WzN9ICb9LE4AOHLK7GQcvLck9LM8tU8YkqpQVn4zM0WDk9s+6P2qUeFL16ADvMKTCqAg=="></enclosure>
+    </item>
+  </channel>
+</rss><!-- sparkle-signatures:
+edSignature: xXaKnU4nBeO65NQRJ2rNCAN9VsrD/2Kue91RvlU2Upw0OgCqaExRjLbcX/D/Zz9rUI5OJHaWd9R5RRIpI6ECAg==
+length: 1225
+-->
