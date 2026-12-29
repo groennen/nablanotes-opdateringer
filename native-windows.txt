@@ -1,0 +1,2 @@
+{"app": "dk.gmbyg.nabla.native.windows", "version": "0.1.0", "byg": 129, "adresse": "https://github.com/groennen/nablanotes-opdateringer/releases/download/native-windows-0.1.0-129/Nabla-Native-0.1.0-129-opdatering.exe", "bytes": 20126254, "sha256": "388a2f283af9e10e8fe106de2170ad8ffc0c6538252a6c580f09f6b279198877", "noter": "Flashcards kan nu ligge i mapper, og de kort, der er svære at huske, samles for sig. Man skal være logget ind for at bruge appen."}
+WK6nImsix0+/fx/0CyeOWeEFOtyEnAXzGAJypc2AxXgUokbPmNkNWzhKHsXqKsx7uiXK2VS3RxNjFzlEPFcJBw==
